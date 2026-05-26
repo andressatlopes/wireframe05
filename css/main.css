@@ -1,0 +1,219 @@
+header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 12.5rem;
+}
+
+header .icon-menu {
+    display: none;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .navigation {
+    display: flex;
+    align-items: center;
+    gap: 6.3rem;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 5.6rem;
+}
+
+header nav ul li a {
+    font-size: 1.4rem;
+    color: #7A7786;
+    transition: all .3s ease;
+    &:hover {
+        color: #000000;
+    }
+}
+
+header .item-menu {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+    span {
+        font-size: 1.4rem;
+        color: #8C8A97;
+        background-color: #E1E0E7;
+        width: 2.4rem;
+        height: 2.4rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    a {
+        font-size: 1.4rem;
+        color: #5F5C6B;
+        font-weight: 500;
+        transition: all .3s ease;
+        &:hover {
+            color: #000000;
+        }
+    }
+}
+
+.s-hero {
+    position: relative;
+    padding-top: 4.9rem;
+}
+
+.s-hero .content-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .left {
+        .app {
+            color: #7A7786;
+            font-size: 1.4rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            background-color: #F1F0F5;
+            border-radius: 3rem;
+            padding: 0.4rem 2rem;
+            display: inline-block;
+            margin-bottom: 2.5rem;
+        }
+        h1 {
+            font-size: 4.8rem;
+            color: #4E4B59;
+            font-weight: 700;
+            max-width: 59.2rem;
+            margin-bottom: 4.4rem;
+        }
+        nav ul {
+            max-width: 39rem;
+            li {
+                display: flex;
+                align-items: center;
+                gap: 1.8rem;
+                margin-bottom: 2.4rem;
+                &:last-child {
+                    margin-bottom: 6.4rem;
+                }
+                span {
+                    font-size: 1.4rem;
+                    color: #8C8A97;
+                    border: 1px solid #8C8A97;
+                    width: 2.4rem;
+                    height: 2.4rem;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+                p {
+                    font-size: 1.6rem;
+                    color: #7A7786;
+                }
+            }
+        }
+        .downloads {
+            width: 17.6rem;
+            height: 6rem;
+            display: flex;
+            align-items: center;
+            gap: 1.6rem;
+        }
+    }
+    .right .ilustration {
+        position: absolute;
+        top: 7rem;
+        left: 57rem;
+    }
+    .right .img-cell {
+        display: none;
+    }
+    .right .circle {
+        display: none;
+    }
+}
+
+@media(max-width: 560px) {
+    header {
+        height: 7rem;
+    }
+    header .container {
+        width: 100%;
+    }
+    header .icon-menu {
+        display: block;
+    }
+    header .navigation {
+        display: none;
+    }
+    header .logo {
+        max-width: 15.9rem;
+    }
+    .s-hero {
+        position: relative;
+        padding-top: 1.5rem;
+    }
+    .s-hero .content-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .s-hero .content-container .app {
+        align-items: center;
+    }
+    .s-hero .content-container .left h1 {
+        font-size: 2.6rem;
+        max-width: 31.8rem;
+        margin-bottom: 2.5rem;
+        text-align: center;
+    }
+    .s-hero .content-container .left nav ul {
+        max-width: 35rem;
+        li {
+            gap: 1.5rem;
+            margin-bottom: 2.6rem;
+            &:last-child {
+                margin-bottom: 3.1rem;
+            }
+            p {
+                font-size: 1.4rem;
+            }
+        }
+    }
+    .s-hero .content-container .left .downloads {
+        margin-bottom: 6.2rem;
+        gap: 0.9rem;
+        max-width: 33.5rem;
+        width: 100%;
+    }
+    .s-hero .content-container .right .ilustration {
+        display: none;
+    }
+    .s-hero .content-container .right .img-cell {
+        position: absolute;
+        top: 47.9rem;
+        left: 7rem;
+        width: 26.4rem;
+        height: 41rem;
+        display: block;
+        z-index: 1;
+        object-fit: cover;
+    }
+    .s-hero .content-container .right .circle {
+        position: absolute;
+        top: 52.4rem;
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(100% + 1rem);
+        height: 37.1rem;
+        display: block;
+        z-index: 0;
+    }
+} 
